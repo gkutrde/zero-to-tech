@@ -10,7 +10,7 @@ from fastapi import Request, Response
 import os
 from dotenv import load_dotenv
 
-load_dotenv()                        # ← 读同目录下的 .env
+load_dotenv()
 
 ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS").split(",")
 
