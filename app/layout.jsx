@@ -23,10 +23,32 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="zh-CN">
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PGHCLPBW"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());",
+          }}
+        />
+      </head>
       <body>
         <div className="app-shell">
           <div className="page-shell">
             <main className="page-content">{children}</main>
+            <footer className="site-footer">
+              <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
+                赣ICP备2026034786号-1
+              </a>
+              <a
+                href="https://beian.mps.gov.cn/#/query/webSearch?code=36012402000320"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <img src="/beian-badge.png" alt="公安备案图标" width="18" height="20" />
+                赣公网安备36012402000320号
+              </a>
+            </footer>
           </div>
         </div>
       </body>
