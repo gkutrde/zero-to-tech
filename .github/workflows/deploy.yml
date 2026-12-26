@@ -2,7 +2,8 @@ name: 发布文字实验室
 
 on:
   push:
-    branches: [main]
+    branches: [master]
+  workflow_dispatch:
 
 permissions:
   contents: read
